@@ -3,14 +3,14 @@
 ## 新建
 ### 1.绑定用户
 ```
-git config --global user.name "NeverError"
-git config --global user.email "837391242@qq.com"
+git config --global user.name "GitHub的用户名"
+git config --global user.email "GitHub的邮箱"
 ```
 ### 2.为Github账户设置SSH key
 ```
 cd ~/.ssh
 ls
-ssh-keygen -t rsa -C "837391242@qq.com"
+ssh-keygen -t rsa -C "GitHub的邮箱"
 //回车-》回车-》回车
 ```
 * 记事本打开id_rsa.pub
